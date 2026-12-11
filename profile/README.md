@@ -120,7 +120,7 @@ docker run --rm -i -v $(pwd)/documents:/data ghcr.io/groupdocs-total/total-net-m
 > "Convert contract.docx to PDF, then sign it with a QR code containing 'Signed by Alice', then watermark every page with 'CONFIDENTIAL'"
 > "Compare old.pdf and new.pdf, list every annotation in the result, and preview page 1"
 
-[Docker image](https://github.com/orgs/groupdocs-total/packages/container/package/total-net-mcp) | [MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.groupdocs-total/groupdocs-total-mcp)
+[Product page](https://products.groupdocs.com/total/mcp/) | [Docker image](https://github.com/orgs/groupdocs-total/packages/container/package/total-net-mcp) | [MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.groupdocs-total/groupdocs-total-mcp) | [All GroupDocs MCP servers](https://docs.groupdocs.com/total/mcp/servers/)
 
 ## Business Use-Cases
 - **Document intake pipelines:** convert incoming files to PDF, then watermark, sign and archive them in one service.
